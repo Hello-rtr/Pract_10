@@ -1,0 +1,86 @@
+﻿<Page x:Class="parct7_ver2.Pages.AppointmentPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:parct7_ver2"
+            xmlns:validators="clr-namespace:parct7_ver2.Validators"
+      xmlns:converters="clr-namespace:parct7_ver2.Converters"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Appointment">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <GroupBox Grid.Row="0" Grid.ColumnSpan="2" Header="Информация о пациенте" Margin="5">
+            <StackPanel>
+                <Button Content="назад" Click="BackButton_Click"/>
+                <TextBlock Text="{Binding CurrentPacient.Midname}"/>
+                <TextBlock Text="{Binding CurrentPacient.Name}"/>
+                <TextBlock Text="{Binding CurrentPacient.LastName}"/>
+                <TextBlock Text="-"/>
+                <TextBlock Text=" Диагноз: "/>
+                <TextBlock Text="{Binding CurrentPacient.Diagnos}" />
+                <TextBlock Text="{Binding CurrentPacient.Birthday, StringFormat=' Дата: {0:dd.MM.yyyy}'}"/>
+                <TextBlock Text="{Binding CurrentPacient.Number, StringFormat=' Номер телефона {0:0 (000)-000-00-00}'}"/>
+                <TextBlock x:Name="coming_of_age"/>
+            </StackPanel>
+        </GroupBox>
+
+        <GroupBox Grid.Row="1" Grid.Column="0" Header="Новый прием" Margin="5">
+            <StackPanel Style="{StaticResource StackPanelVert}">
+                <Label Content="Дата приема (дд.мм.гггг)"/>
+                <TextBox Text="{Binding NewAppointment.Date, Mode=TwoWay}" IsReadOnly="True"/>
+
+                <Label Content="Диагноз"/>
+                <TextBox Style="{StaticResource BigTextBoxValidations}">
+                    <TextBox.Text>
+                        <Binding Path="NewAppointment.Diagnos" UpdateSourceTrigger="PropertyChanged" Mode="TwoWay">
+                            <Binding.ValidationRules>
+                                <validators:StringValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <Label Content="Рекомендации"/>
+                <TextBox Style="{StaticResource BigTextBoxValidations}">
+                    <TextBox.Text>
+                        <Binding Path="NewAppointment.Recomendation" UpdateSourceTrigger="PropertyChanged" Mode="TwoWay">
+                            <Binding.ValidationRules>
+                                <validators:StringValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <Button Content="Сохранить прием" Click="SaveAppointment_Click" Style="{StaticResource AddButton}"/>
+            </StackPanel>
+        </GroupBox>
+
+        <GroupBox Grid.Row="1" Grid.Column="1" Header="История приемов">
+            <ListView ItemsSource="{Binding CurrentPacient.AppointmentStories}">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <Border Style="{StaticResource grayBorder}">
+                            <StackPanel Style="{StaticResource StackPanelVert}">
+                                <TextBlock Text="{Binding Date , StringFormat='Дата: {0:dd.MM.yyyy}'}"/>
+                                <TextBlock Text="{Binding Diagnos}"/>
+                                <TextBlock Text="{Binding Recomendation}"/>
+                                <TextBlock Text="{Binding DoctorFIO}"/>
+                            </StackPanel>
+                        </Border>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </GroupBox>
+    </Grid>
+</Page>

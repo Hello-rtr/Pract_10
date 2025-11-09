@@ -1,0 +1,315 @@
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.cache
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.lref
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.exe
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.deps.json
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.runtimeconfig.json
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.g.resources
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfoInputs.cache
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfo.cs
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.csproj.CoreCompileInputs.cache
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\refint\parct7_ver2.dll
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.genruntimeconfig.cache
+C:\Users\hello\OneDrive\Рабочий стол\WPF_практика_6\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\ref\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.exe
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.deps.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.runtimeconfig.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.lref
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.g.resources
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfoInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfo.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.csproj.CoreCompileInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.sourcelink.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\refint\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.genruntimeconfig.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\ref\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.lref
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.exe
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.deps.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.runtimeconfig.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.g.resources
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfoInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfo.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.csproj.CoreCompileInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.sourcelink.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\refint\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.genruntimeconfig.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\ref\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (2) 2\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.exe
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.deps.json
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.runtimeconfig.json
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.cache
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.lref
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.baml
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.baml
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.g.resources
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfoInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfo.cs
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.csproj.CoreCompileInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.sourcelink.json
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\refint\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.genruntimeconfig.cache
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\ref\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\pract7,8\pract7,8\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_Content.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Menu.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_Content.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Menu.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\Colors\DefaultColors.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.exe
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.deps.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.runtimeconfig.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\Colors\DefaultColors.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_Content.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.lref
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.g.resources
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfoInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfo.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.csproj.CoreCompileInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.sourcelink.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\refint\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.genruntimeconfig.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\ref\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MyMenu.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MyMenu.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\Colors\DarckColors.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll.config
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.exe
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll.config
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.deps.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.runtimeconfig.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\Colors\DarckColors.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\Colors\DefaultColors.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MyMenu.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_Content.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.lref
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MyMenu.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.g.resources
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfoInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfo.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.csproj.CoreCompileInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.sourcelink.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\refint\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.genruntimeconfig.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\ref\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (4)\parct7_ver2 (3)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Grid.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.exe
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll.config
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.deps.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.runtimeconfig.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\Colors\DarckColors.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\Colors\DefaultColors.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Grid.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MyMenu.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_Content.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.lref
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MyMenu.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.g.resources
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfoInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfo.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.csproj.CoreCompileInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.sourcelink.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\refint\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.genruntimeconfig.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\ref\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\TextBlock.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Label.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\DataTemplate.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\StackPanel.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Border.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\DatePicker.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver_pract_9\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\DockPanel.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.exe
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll.config
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.deps.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.runtimeconfig.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\bin\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\Colors\DarckColors.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\Colors\DefaultColors.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Border.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\DataTemplate.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\DatePicker.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\DockPanel.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Grid.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\Label.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\StackPanel.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\TextBlock.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_Content.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2_MarkupCompile.lref
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\App.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Entrance.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\NewPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\RedactPacient.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\Pages\Registration.baml
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.g.resources
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfoInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.AssemblyInfo.cs
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.csproj.CoreCompileInputs.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.sourcelink.json
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\refint\parct7_ver2.dll
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.pdb
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\parct7_ver2.genruntimeconfig.cache
+C:\Users\hello\Downloads\Telegram Desktop\parct7_ver2 (5)\parct7_ver2\parct7_ver2\obj\Debug\net8.0-windows\ref\parct7_ver2.dll

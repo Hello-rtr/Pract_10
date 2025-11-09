@@ -1,0 +1,8 @@
+{
+  "DoctorId": 11111,
+  "Name": "Аркадий",
+  "Midname": "Евгеньевич",
+  "LastName": "Паровозов",
+  "Speciality": "Эндокренолог",
+  "Password": "SuperDoctor"
+}

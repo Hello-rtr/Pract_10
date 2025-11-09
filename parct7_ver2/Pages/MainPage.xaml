@@ -1,0 +1,55 @@
+﻿<Page x:Class="parct7_ver2.Pages.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:parct7_ver2"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="MainPage">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <GroupBox Header="Информация о докторе" >
+            <StackPanel>
+                <TextBlock Text="{Binding DoctorInfo.Midname}" Style="{StaticResource InfoTextBlock}"/>
+                <TextBlock Text="{Binding DoctorInfo.Name}" Style="{StaticResource InfoTextBlock}"/>
+                <TextBlock Text="{Binding DoctorInfo.LastName}" Style="{StaticResource InfoTextBlock}"/>
+                <TextBlock Text="-" Style="{StaticResource InfoTextBlock}"/>
+                <TextBlock Text="{Binding DoctorInfo.Speciality}" Style="{StaticResource InfoTextBlock}"/>
+                <TextBlock Text="ID:" Style="{StaticResource InfoTextBlock}"/>
+                <TextBlock Text="{Binding DoctorInfo.DoctorId}" Style="{StaticResource InfoTextBlock}"/>
+            </StackPanel>
+        </GroupBox>
+
+        <StackPanel Grid.Row="1">
+            <Button Content="Создать пациента" Click="CreatePatientButton_Click" Style="{StaticResource AddButton}"/>
+            <Button Content="Начать прием" Click="StartPriemButton_Click" Style="{StaticResource AddButton}"/>
+            <Button Content="Изменить информацию" Click="EditInfoButton_Click" Style="{StaticResource DelButton}"/>
+            <Button Content="Удалить пациента" Click="DeleteUser" />
+            <Button Content="У" Click="UpdateInfo_Click" />
+        </StackPanel>
+
+        <ListView Grid.Row="2" ItemsSource="{Binding AllPacients}" SelectedItem="{Binding SelectedPatient}"
+              MouseDoubleClick="PatientList_DoubleClick">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border Style="{StaticResource grayBorder}">
+                    <StackPanel>
+                            <TextBlock Text="{Binding Midname}" Style="{StaticResource InfoTextBlock}"/>
+                            <TextBlock Text="{Binding Name}" Style="{StaticResource InfoTextBlock}"/>
+                            <TextBlock Text="{Binding LastName}" Style="{StaticResource InfoTextBlock}"/>
+                            <TextBlock Text="{Binding Diagnos}" Style="{StaticResource InfoTextBlock}"/>
+                            <TextBlock Text="{Binding Number,StringFormat=' {0:0 (000)-000-00-00}'}" Style="{StaticResource InfoTextBlock}"/>
+                        </StackPanel>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+</Page>
