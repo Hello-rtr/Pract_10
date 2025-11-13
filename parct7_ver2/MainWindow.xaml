@@ -1,0 +1,19 @@
+﻿<Window x:Class="parct7_ver2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:parct7_ver2"
+        mc:Ignorable="d"
+        Background="{DynamicResource Background}"
+        Title="Pract_7" Height="835" Width="1057">
+    <DockPanel>
+        <Menu Background="{DynamicResource Background}" Width="81" Height="40" VerticalAlignment="Top">
+            <MenuItem Header="Настройки">
+                <MenuItem Header="Сменить тему" Click="test"/>
+            </MenuItem>
+        </Menu>
+        <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden">
+        </Frame>
+    </DockPanel>
+</Window>

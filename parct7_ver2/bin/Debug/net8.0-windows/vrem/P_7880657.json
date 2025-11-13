@@ -1,0 +1,17 @@
+{
+  "PacientId": 7880657,
+  "Name": "Руслан",
+  "Midname": "Идрисов ",
+  "LastName": "Русланович",
+  "Birthday": "29.03.2006",
+  "LastAppoitment": "",
+  "Diagnos": "Простуда",
+  "AppointmentStories": [
+    {
+      "Date": "30.10.2025 8:57:46",
+      "DoctorFIO": "Годовых Егор Дмитриевич",
+      "Diagnos": "Простуда",
+      "Recomendation": "Выздоравливать "
+    }
+  ]
+}

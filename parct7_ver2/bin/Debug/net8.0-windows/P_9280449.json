@@ -1,0 +1,18 @@
+{
+  "PacientId": 9280449,
+  "Name": "Маша",
+  "Midname": "Каша",
+  "LastName": "Саша",
+  "Birthday": "0001-01-01T00:00:00",
+  "LastAppoitment": "",
+  "Number": 79999999999,
+  "Diagnos": "dsdsad",
+  "AppointmentStories": [
+    {
+      "Date": "10.11.2025 3:42:17",
+      "DoctorFIO": "Годовых Егор Дмитриевич",
+      "Diagnos": "dsdsad",
+      "Recomendation": "ddddddddd"
+    }
+  ]
+}

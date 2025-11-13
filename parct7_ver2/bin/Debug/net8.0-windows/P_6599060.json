@@ -1,0 +1,42 @@
+{
+  "PacientId": 6599060,
+  "Name": "adgfdsg",
+  "Midname": "gfdgfdg",
+  "LastName": "gfdgfdg",
+  "Birthday": "0001-01-01T00:00:00",
+  "LastAppoitment": "",
+  "Number": 89221001919,
+  "Diagnos": "dasdasd",
+  "AppointmentStories": [
+    {
+      "Date": "10.11.2025 3:20:20",
+      "DoctorFIO": "Годовых Егор Дмитриевич",
+      "Diagnos": "dsdsad",
+      "Recomendation": "dsadsada"
+    },
+    {
+      "Date": "10.11.2025 3:36:23",
+      "DoctorFIO": "Годовых Егор Дмитриевич",
+      "Diagnos": "",
+      "Recomendation": ""
+    },
+    {
+      "Date": "10.11.2025 3:38:23",
+      "DoctorFIO": "Годовых Егор Дмитриевич",
+      "Diagnos": "",
+      "Recomendation": "dasdsa"
+    },
+    {
+      "Date": "10.11.2025 3:39:59",
+      "DoctorFIO": "Годовых Егор Дмитриевич",
+      "Diagnos": "",
+      "Recomendation": ""
+    },
+    {
+      "Date": "10.11.2025 3:40:49",
+      "DoctorFIO": "Годовых Егор Дмитриевич",
+      "Diagnos": "dasdasd",
+      "Recomendation": "dsdsad"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+﻿<Page x:Class="parct7_ver2.Pages.Registration"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:parct7_ver2"
+      xmlns:validators="clr-namespace:parct7_ver2.Validators"
+      xmlns:converters="clr-namespace:parct7_ver2.Converters"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Registration">
+    <Page.Resources>
+        <local:Doctor x:Key="DoctorVhod"/>
+    </Page.Resources>
+    <Grid>
+        <StackPanel Style="{StaticResource StackPanelVert}">
+            <StackPanel.DataContext>
+                <Binding Source="{StaticResource DoctorVhod}"/>
+            </StackPanel.DataContext>
+            <Label Content="Регистрация пользователя" Style="{StaticResource LabelFon}"/>
+            <DockPanel Style="{StaticResource DockNoChild}">
+                <Label Content="Имя"  Style="{StaticResource LabelDock}"/>
+                <TextBox Style="{StaticResource TextBoxValidations}">
+                    <TextBox.Text>
+                        <Binding Path="Name" UpdateSourceTrigger="PropertyChanged" Mode="TwoWay">
+                            <Binding.ValidationRules>
+                                <validators:LettersValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+            </DockPanel>
+            <DockPanel Style="{StaticResource DockNoChild}">
+                <Label Content="Фамилия"  Style="{StaticResource LabelDock}"/>
+                <TextBox Style="{StaticResource TextBoxValidations}">
+                    <TextBox.Text>
+                        <Binding Path="Midname" UpdateSourceTrigger="PropertyChanged" Mode="TwoWay">
+                            <Binding.ValidationRules>
+                                <validators:LettersValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+            </DockPanel>
+            <DockPanel Style="{StaticResource DockNoChild}">
+                <Label Content="Отчество"  Style="{StaticResource LabelDock}"/>
+                <TextBox Style="{StaticResource TextBoxValidations}">
+                    <TextBox.Text>
+                        <Binding Path="LastName" UpdateSourceTrigger="PropertyChanged" Mode="TwoWay">
+                            <Binding.ValidationRules>
+                                <validators:LettersValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+            </DockPanel>
+            <DockPanel Style="{StaticResource DockNoChild}">
+                <Label Content="Специализация"  Style="{StaticResource LabelDock}"/>
+                <TextBox Style="{StaticResource TextBoxValidations}">
+                    <TextBox.Text>
+                        <Binding Path="Speciality" UpdateSourceTrigger="PropertyChanged" Mode="TwoWay">
+                            <Binding.ValidationRules>
+                                <validators:StringValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+            </DockPanel>
+            <DockPanel Style="{StaticResource DockNoChild}">
+                <Label Content="Пароль"  Style="{StaticResource LabelDock}"/>
+                <TextBox Style="{StaticResource TextBoxValidations}">
+                    <TextBox.Text>
+                        <Binding Path="Password" UpdateSourceTrigger="PropertyChanged" Mode="TwoWay">
+                            <Binding.ValidationRules>
+                                <validators:StringValidation/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+            </DockPanel>
+            <!--<DockPanel Style="{StaticResource DockNoChild}">
+                <Label Content="Подтверждение пароля" DockPanel.Dock="Left"/>
+                <TextBox Width="100" DockPanel.Dock="Left" Margin="0,0,25,0"/>
+            </DockPanel>-->
+            <Button Click="RegistrationDoctor" Content="Регистрация" Style="{StaticResource AddButton}"/>
+        </StackPanel>
+    </Grid>
+</Page>
